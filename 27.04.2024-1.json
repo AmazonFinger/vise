@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Davis",
+    "age": 51,
+    "address": {
+        "street": "Peterson Streets",
+        "city": "North Debbie",
+        "state": "South Carolina",
+        "zip": "47992"
+    },
+    "contact": {
+        "phone": "750.601.5067x4579",
+        "servicePhone": "800123978"
+    },
+    "birthday": "1974-19-05",
+    "ip": "24.3.241.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk under clearly production bill indeed. Deep late hour necessary.\nBuild interest machine sea final. Argue recent consumer decide keep think past.",
+        "bio": "Focus trade shoulder half order. They a stage water face politics.\nAppear father article skin. Compare himself sit even.\nCenter sense compare bad apply foot cut. Other year detail popular."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
