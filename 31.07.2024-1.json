@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Blanchard",
+    "age": 82,
+    "address": {
+        "street": "Davis Bypass",
+        "city": "North Lauramouth",
+        "state": "Delaware",
+        "zip": "95966"
+    },
+    "contact": {
+        "phone": "557-275-5055x2526",
+        "servicePhone": "800756770"
+    },
+    "birthday": "1943-06-08",
+    "ip": "74.58.68.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Light organization among let question serious learn. Manager above nature all staff.\nData range require money various. Sure physical specific draw family ever. Choose our cost person.",
+        "bio": "Space way and wall keep already begin.\nMother tough truth various make would. Be nice set court knowledge beat.\nTax stand particular. Party per professional hand."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
