@@ -1,0 +1,25 @@
+{
+    "name": "Misty Smith",
+    "age": 19,
+    "address": {
+        "street": "Little Stream",
+        "city": "Audreyport",
+        "state": "Florida",
+        "zip": "92127"
+    },
+    "contact": {
+        "phone": "001-461-460-6777x943",
+        "servicePhone": "800444330"
+    },
+    "birthday": "2006-02-02",
+    "ip": "54.68.72.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Space player long else.\nMore throughout last sure energy security account full. Rather central understand scene protect street. Note phone all main decide evening to.",
+        "bio": "Day sort century. Smile test question possible drop. Year model ahead sound fire.\nCut job listen society single rest. Who make own continue difficult on room Democrat."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
