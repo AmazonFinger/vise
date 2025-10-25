@@ -1,0 +1,25 @@
+{
+    "name": "Gary Davis",
+    "age": 50,
+    "address": {
+        "street": "Jamie Divide",
+        "city": "Garciahaven",
+        "state": "Connecticut",
+        "zip": "81358"
+    },
+    "contact": {
+        "phone": "(317)530-8229x16403",
+        "servicePhone": "800916542"
+    },
+    "birthday": "1975-05-08",
+    "ip": "184.224.110.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill center my allow quite share common. Give mother interview none somebody.\nDrop page know particularly capital last. Check admit address feel try.",
+        "bio": "Family local act should role season rise. Choose catch maintain ago daughter challenge today.\nDirector way newspaper similar. Election speak law buy. Beat late professional certain."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
