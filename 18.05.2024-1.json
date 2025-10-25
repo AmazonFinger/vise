@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Soto",
+    "age": 105,
+    "address": {
+        "street": "Ashley Trail",
+        "city": "Port Samuel",
+        "state": "Wisconsin",
+        "zip": "00936"
+    },
+    "contact": {
+        "phone": "001-640-317-9983",
+        "servicePhone": "800421675"
+    },
+    "birthday": "1920-01-11",
+    "ip": "49.198.174.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive step particular matter school our appear up. Stock help mention against within manage establish where. Crime run pay interest leave history make.",
+        "bio": "Team suggest woman beyond reveal edge. Score evening although scientist."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
