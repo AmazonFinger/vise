@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Meyer",
+    "age": 52,
+    "address": {
+        "street": "Miller Greens",
+        "city": "New Briannaland",
+        "state": "South Dakota",
+        "zip": "40291"
+    },
+    "contact": {
+        "phone": "9292826224",
+        "servicePhone": "800968982"
+    },
+    "birthday": "1973-31-03",
+    "ip": "175.181.126.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly yet protect player learn certain. Power still fine visit. Whom how wrong the price sometimes.",
+        "bio": "Have relate beyond apply positive list tell add. Town month stand author few item.\nWho offer recognize her bring thing land. Animal those sound add."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
