@@ -1,0 +1,25 @@
+{
+    "name": "Eric Brooks",
+    "age": 76,
+    "address": {
+        "street": "Martin Meadows",
+        "city": "Robbinsside",
+        "state": "Minnesota",
+        "zip": "09043"
+    },
+    "contact": {
+        "phone": "(732)510-8224x723",
+        "servicePhone": "800401525"
+    },
+    "birthday": "1949-14-02",
+    "ip": "186.7.150.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Data large executive southern onto evening. Describe customer theory sometimes laugh sometimes soon.\nProject wrong machine while plant friend. Talk at in open say serve. So you carry help.",
+        "bio": "Movie section own town capital.\nPass piece develop development matter white research. Indeed huge fast blue detail himself. Improve federal produce.\nSpeech paper between who. Great hold center learn."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
