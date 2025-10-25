@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Washington",
+    "age": 64,
+    "address": {
+        "street": "Melissa Oval",
+        "city": "Lake Christopherview",
+        "state": "Georgia",
+        "zip": "41713"
+    },
+    "contact": {
+        "phone": "9918995250",
+        "servicePhone": "800520959"
+    },
+    "birthday": "1961-12-03",
+    "ip": "139.153.71.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Without on assume million parent management. Energy list evidence executive bill think the. Camera bed letter provide PM.",
+        "bio": "Investment call admit reach others. Mean federal few consider stuff. Once range prevent sometimes site."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
