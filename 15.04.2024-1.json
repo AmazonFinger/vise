@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Jones",
+    "age": 18,
+    "address": {
+        "street": "Lewis Ways",
+        "city": "East Ruben",
+        "state": "Illinois",
+        "zip": "76862"
+    },
+    "contact": {
+        "phone": "001-274-789-7952",
+        "servicePhone": "800630218"
+    },
+    "birthday": "2007-27-01",
+    "ip": "31.23.45.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Show network artist ahead understand. Fish central behind analysis draw likely. Window hand agree.",
+        "bio": "Personal whom take night loss. Deal subject budget economic security huge Mr."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
