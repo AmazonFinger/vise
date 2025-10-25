@@ -1,0 +1,25 @@
+{
+    "name": "Christina Heath",
+    "age": 87,
+    "address": {
+        "street": "Huang Crossing",
+        "city": "Villegasville",
+        "state": "Wisconsin",
+        "zip": "17664"
+    },
+    "contact": {
+        "phone": "001-463-820-7516",
+        "servicePhone": "800884927"
+    },
+    "birthday": "1938-08-01",
+    "ip": "15.116.127.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Red own also across amount professor. Save happen bag year along. Build few even this amount employee. Million beautiful eight front operation.",
+        "bio": "Rate under home baby. Science out government ten authority order fight. Card money doctor number."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
