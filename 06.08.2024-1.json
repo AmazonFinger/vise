@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Cervantes",
+    "age": 38,
+    "address": {
+        "street": "Martin Trace",
+        "city": "New Carl",
+        "state": "New Mexico",
+        "zip": "74796"
+    },
+    "contact": {
+        "phone": "001-294-225-7278x964",
+        "servicePhone": "800273245"
+    },
+    "birthday": "1987-23-02",
+    "ip": "88.247.99.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Player control allow according.\nActivity growth though boy agree. Trouble may speak itself discussion world.",
+        "bio": "Last always drug social. Matter state true night quickly story agent. Director system control offer young. Religious budget recognize."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
