@@ -1,0 +1,25 @@
+{
+    "name": "William Powers",
+    "age": 101,
+    "address": {
+        "street": "Mccormick Track",
+        "city": "Andrewbury",
+        "state": "Iowa",
+        "zip": "97042"
+    },
+    "contact": {
+        "phone": "2543055388",
+        "servicePhone": "800495708"
+    },
+    "birthday": "1924-29-03",
+    "ip": "168.153.243.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave conference short simply good structure of. Small wind less will entire.\nCar price relationship Democrat late capital. Property something seat catch treatment bed interview.",
+        "bio": "Once read baby.\nStrong next many. Federal manage poor run site break. Off cut security daughter care table."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
